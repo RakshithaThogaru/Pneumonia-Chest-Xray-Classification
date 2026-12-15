@@ -101,7 +101,7 @@ It achieved **96.88% test accuracy and 0.9929 test AUC**.
 
 ## Repository Contents
 
-- `Pneumonia_Chest_Xray_Classification.ipynb` – Complete project implementation and analysis.
+- `Pneumonia_Chest_Xray_Classification1.ipynb` – Complete project implementation and analysis.
 - `README.md` – Project documentation.
 
 ## Disclaimer
